@@ -124,7 +124,18 @@ empire-lupinone-pentest/
 │   ├── README.md
 │   └── Empire Lupin Machine Security Assessment Report.pdf
 ├── evidence/
-│   └── README.md
+│    ├── README.md
+│    ├── reconnaissance/
+│    │   └── nmap-service-enumeration.png
+│    ├── web-enumeration/
+│    │   ├── robots-txt.png
+│    │   └── hidden-file-discovery.png
+│    ├── initial-access/
+│    │   └── ssh-access.png
+│    └── privilege-escalation/
+│        ├── sudo-delegation.png
+│        ├── arsene-access.png
+│        └── root-access.png
 ├── docs/
 │   ├── findings-summary.md
 │   ├── attack-path.md
